@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAPA BOSEN IMO • Jual Akun Polosan Immortal MLBB</title>
+    <meta name="description" content="JAPA BOSEN IMO - Toko terpercaya jual akun polosan Mythical Immortal Mobile Legends (MLBB). Transaksi direct aman, data bersih all unbind, proses cepat via WhatsApp.">
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#040812',
+                        surface: '#0a1224',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styling: Subtle Animated Neon Grid, Glassmorphism & Lightbox Motion -->
+    <style>
+        body {
+            background-color: #040812;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        /* Latar belakang grid neon biru & perak halus yang bergerak pelan */
+        .animated-grid {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background-image:
+                linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(226, 232, 240, 0.045) 1px, transparent 1px);
+            background-size: 48px 48px;
+            animation: gridDrift 28s linear infinite;
+            mask-image: radial-gradient(ellipse 90% 70% at 50% 10%, #000 35%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 10%, #000 35%, transparent 100%);
+            pointer-events: none;
+        }
+
+        @keyframes gridDrift {
+            0% { background-position: 0 0; }
+            100% { background-position: 48px 48px; }
+        }
+
+        /* Cahaya radial lembut di latar belakang */
+        .ambient-glow {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            background:
+                radial-gradient(circle at 18% 12%, rgba(14, 165, 233, 0.14), transparent 42%),
+                radial-gradient(circle at 82% 28%, rgba(59, 130, 246, 0.10), transparent 45%),
+                radial-gradient(circle at 50% 85%, rgba(148, 163, 184, 0.06), transparent 48%);
+        }
+
+        /* Efek kartu glassmorphism bersih dengan border 1px tajam */
+        .glass-card {
+            background: linear-gradient(145deg, rgba(15, 23, 42, 0.72), rgba(7, 13, 27, 0.82));
+            border: 1px solid rgba(148, 163, 184, 0.14);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(56, 189, 248, 0.42);
+            box-shadow: 0 12px 32px -12px rgba(14, 165, 233, 0.22);
+        }
+
+        /* Animasi pop-in halus untuk lightbox */
+        .lightbox-pop {
+            animation: popIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes popIn {
+            from { opacity: 0; transform: scale(0.95) translateY(8px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        /* Scrollbar gelap tipis */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #040812;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #334155;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-sky-500/30 selection:text-white min-h-screen flex flex-col">
+
+    <!-- Background Effects -->
+    <div class="animated-grid" aria-hidden="true"></div>
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <!-- ==================== 1. NAVBAR ==================== -->
+    <header class="sticky top-0 z-30 border-b border-slate-800/70 bg-[#040812]/80 backdrop-blur-md">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+            <!-- Brand & Status Badge -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-sky-500 to-blue-700 text-white shadow-lg shadow-sky-500/20">
+                    <!-- Inline SVG Crown / Immortal Emblem -->
+                    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-display text-sm sm:text-base font-extrabold tracking-wide text-white leading-tight">
+                        JAPA BOSEN <span class="text-sky-400">IMO</span>
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 text-[10px] font-medium text-emerald-400">
+                        <span class="relative flex h-1.5 w-1.5">
+                            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                        </span>
+                        Ready Stock
+                    </span>
+                </div>
+            </a>
+
+            <!-- Navigasi Desktop -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+                <a href="#keunggulan" class="hover:text-white transition-colors">Keunggulan</a>
+                <a href="#transaksi" class="hover:text-white transition-colors">Sistem Direct</a>
+                <a href="#testimoni" class="hover:text-white transition-colors">Testimoni</a>
+            </nav>
+
+            <!-- Tombol Order WA -->
+            <a href="#" data-wa-link class="inline-flex items-center gap-2 rounded-xl border border-sky-400/30 bg-sky-500 px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-sky-500/20 hover:bg-sky-400 hover:-translate-y-0.5 transition-all">
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825 0 6.938 3.112 6.938 6.937 0 3.824-3.113 6.937-6.938 6.937z"/>
+                </svg>
+                <span>Order WA</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="flex-1">
+        <!-- ==================== 2. HERO SECTION ==================== -->
+        <section class="relative px-4 pt-16 pb-14 sm:px-6 sm:pt-24 sm:pb-20">
+            <div class="mx-auto max-w-4xl text-center">
+                <!-- Eyebrow Pill -->
+                <div class="inline-flex items-center gap-2 rounded-full border border-sky-500/25 bg-sky-500/10 px-4 py-1.5 text-xs font-medium text-sky-300 mb-6">
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                    MLBB Immortal Polosan Store • Terpercaya
+                </div>
+
+                <!-- Headline Utama -->
+                <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
+                    Akun Polosan
+                    <span class="bg-gradient-to-r from-sky-300 via-sky-400 to-blue-500 bg-clip-text text-transparent">
+                        Immortal MLBB
+                    </span>
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="mx-auto mt-5 max-w-2xl text-sm sm:text-base lg:text-lg text-slate-300 leading-relaxed">
+                    Dapatkan akun <strong class="text-white">Mythical Immortal</strong> bersih, polosan, dan siap di-bind (monsep aman) di <strong class="text-white">JAPA BOSEN IMO</strong>. Proses cepat lewat transaksi direct langsung bersama admin tanpa ribet.
+                </p>
+
+                <!-- Tombol CTA -->
+                <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                    <a href="#" data-wa-link class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 px-7 py-3.5 text-sm sm:text-base font-bold text-white shadow-xl shadow-sky-500/25 hover:from-sky-400 hover:to-blue-500 hover:-translate-y-0.5 transition-all">
+                        <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825 0 6.938 3.112 6.938 6.937 0 3.824-3.113 6.937-6.938 6.937z"/>
+                        </svg>
+                        Order via WhatsApp
+                    </a>
+                    <a href="#testimoni" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-900/70 px-7 py-3.5 text-sm sm:text-base font-semibold text-slate-200 hover:border-slate-500 hover:bg-slate-800/80 hover:text-white transition-all">
+                        Lihat Testimoni
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Compact Highlight Stat Cards -->
+                <div class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 max-w-3xl mx-auto">
+                    <div class="glass-card rounded-2xl p-4 text-center">
+                        <p class="font-display text-xl sm:text-2xl font-extrabold text-white">100%</p>
+                        <p class="mt-0.5 text-xs text-slate-400">Aman &amp; Data Polosan</p>
+                    </div>
+                    <div class="glass-card rounded-2xl p-4 text-center">
+                        <p class="font-display text-xl sm:text-2xl font-extrabold text-sky-400">Sat-Set</p>
+                        <p class="mt-0.5 text-xs text-slate-400">Proses Cepat &amp; Responsif</p>
+                    </div>
+                    <div class="glass-card rounded-2xl p-4 text-center">
+                        <p class="font-display text-xl sm:text-2xl font-extrabold text-white">Direct</p>
+                        <p class="mt-0.5 text-xs text-slate-400">Transaksi Langsung Admin</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. KEUNGGULAN / KENAPA PILIH KAMI ==================== -->
+        <section id="keunggulan" class="px-4 py-14 sm:px-6 sm:py-20 border-t border-slate-800/60">
+            <div class="mx-auto max-w-6xl">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-xs font-bold uppercase tracking-widest text-sky-400">Kenapa Pilih Kami</span>
+                    <h2 class="font-display mt-2 text-2xl sm:text-3xl font-bold text-white">
+                        Kualitas Akun &amp; Layanan Terbaik
+                    </h2>
+                    <p class="mt-2.5 text-sm text-slate-400">
+                        Setiap akun yang kami jual sudah melewati pengecekan ketat demi kenyamanan dan keamanan pembeli.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                    <!-- Keunggulan 1 -->
+                    <div class="glass-card rounded-2xl p-5 sm:p-6">
+                        <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-500/15 border border-sky-400/25 text-sky-400 mb-4">
+                            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-white">Data Bersih &amp; All Unbind</h3>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                            Status akun polosan/monsep aman tanpa bind pihak ketiga. Siap langsung diamankan ke email pribadi Anda.
+                        </p>
+                    </div>
+
+                    <!-- Keunggulan 2 -->
+                    <div class="glass-card rounded-2xl p-5 sm:p-6">
+                        <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-500/15 border border-sky-400/25 text-sky-400 mb-4">
+                            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-white">Rank Immortal Terjamin</h3>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                            Tier Mythical Immortal asli dan sesuai deskripsi stok yang ditawarkan. Bukan hasil cheat atau program ilegal.
+                        </p>
+                    </div>
+
+                    <!-- Keunggulan 3 -->
+                    <div class="glass-card rounded-2xl p-5 sm:p-6">
+                        <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-500/15 border border-sky-400/25 text-sky-400 mb-4">
+                            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-white">Garansi &amp; After-Sales</h3>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                            Kami pandu proses pengamanan akun hingga tuntas dan memberikan jaminan sesuai kesepakatan di awal transaksi.
+                        </p>
+                    </div>
+
+                    <!-- Keunggulan 4 -->
+                    <div class="glass-card rounded-2xl p-5 sm:p-6">
+                        <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-500/15 border border-sky-400/25 text-sky-400 mb-4">
+                            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-white">Fast Response WA</h3>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                            Admin standby untuk cek ketersediaan stok, kirim detail screenshot akun, dan memproses order dengan cepat.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 4. SISTEM TRANSAKSI DIRECT ==================== -->
+        <section id="transaksi" class="px-4 py-14 sm:px-6 sm:py-20 border-t border-slate-800/60">
+            <div class="mx-auto max-w-6xl">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-xs font-bold uppercase tracking-widest text-sky-400">Alur Pembelian</span>
+                    <h2 class="font-display mt-2 text-2xl sm:text-3xl font-bold text-white">
+                        Sistem Transaksi Direct
+                    </h2>
+                    <p class="mt-2.5 text-sm text-slate-400">
+                        Proses transparan, sederhana, dan langsung ditangani oleh admin resmi <strong class="text-slate-200">JAPA BOSEN IMO</strong>.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                    <!-- Step 1 -->
+                    <div class="glass-card rounded-2xl p-5 sm:p-6 relative overflow-hidden">
+                        <span class="font-display text-3xl font-extrabold text-sky-500/25 absolute top-4 right-5">01</span>
+                        <div class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-sky-500 text-xs font-bold text-white mb-4">
+                            1
+                        </div>
+                        <h3 class="font-display text-base font-bold text-white">Pilih &amp; Konfirmasi Stok</h3>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                            Hubungi WhatsApp kami untuk menanyakan stok akun polosan Immortal terbaru beserta detail spesifikasi dan harga.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="glass-card rounded-2xl p-5 sm:p-6 relative overflow-hidden">
+                        <span class="font-display text-3xl font-extrabold text-sky-500/25 absolute top-4 right-5">02</span>
+                        <div class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-sky-500 text-xs font-bold text-white mb-4">
+                            2
+                        </div>
+                        <h3 class="font-display text-base font-bold text-white">Pembayaran Direct</h3>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                            Setelah deal, lakukan pembayaran direct ke rekening bank, E-Wallet, atau QRIS resmi yang dikirim oleh admin.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="glass-card rounded-2xl p-5 sm:p-6 relative overflow-hidden">
+                        <span class="font-display text-3xl font-extrabold text-sky-500/25 absolute top-4 right-5">03</span>
+                        <div class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-sky-500 text-xs font-bold text-white mb-4">
+                            3
+                        </div>
+                        <h3 class="font-display text-base font-bold text-white">Kirim Data &amp; Panduan</h3>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                            Pembayaran terverifikasi, data akun lengkap langsung dikirim disertai panduan pengamanan agar 100% aman di tangan Anda.
+                        </p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="glass-card rounded-2xl p-5 sm:p-6 relative overflow-hidden">
+                        <span class="font-display text-3xl font-extrabold text-sky-500/25 absolute top-4 right-5">04</span>
+                        <div class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500 text-xs font-bold text-white mb-4">
+                            ✓
+                        </div>
+                        <h3 class="font-display text-base font-bold text-white">Selesai &amp; Cek Akun</h3>
+                        <p class="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                            Silakan login, cek kondisi akun secara menyeluruh, ubah password/email, dan akun siap digunakan untuk push rank.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Catatan Transparansi Direct -->
+                <div class="mt-6 rounded-2xl border border-sky-500/20 bg-sky-500/5 px-5 py-4 flex flex-col sm:flex-row items-start sm:items-center gap-3">
+                    <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-sky-400">
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        <strong class="text-white">Catatan Penting:</strong> Seluruh transaksi dilakukan secara transparan langsung dengan admin resmi tanpa perantara yang merepotkan. Pastikan Anda hanya menghubungi nomor WhatsApp yang tertera di website ini.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5. GALERI TESTIMONI (GRID RAPAT + LIGHTBOX) ==================== -->
+        <section id="testimoni" class="px-4 py-14 sm:px-6 sm:py-20 border-t border-slate-800/60">
+            <div class="mx-auto max-w-6xl">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-xs font-bold uppercase tracking-widest text-sky-400">Bukti Transaksi</span>
+                    <h2 class="font-display mt-2 text-2xl sm:text-3xl font-bold text-white">
+                        Galeri Testimoni
+                    </h2>
+                    <p class="mt-2.5 text-sm text-slate-400">
+                        Kumpulan bukti transaksi direct selesai bersama <strong class="text-slate-200">JAPA BOSEN IMO</strong>. Klik gambar untuk melihat ukuran penuh dengan lebih jelas.
+                    </p>
+                </div>
+
+                <!-- Grid Rapat: 3 kolom (mobile), 4 kolom (tablet), 6 kolom (desktop) -->
+                <!-- Tidak ada tombol/form upload untuk pengunjung -->
+                <div id="testimonialGrid" class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-2.5 sm:gap-3.5">
+                    <!-- Kartu testimoni dirender otomatis oleh JavaScript dari array TESTIMONI_LIST -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 6. FINAL CTA BANNER ==================== -->
+        <section class="px-4 py-12 sm:px-6 sm:py-20 border-t border-slate-800/60">
+            <div class="mx-auto max-w-4xl">
+                <div class="glass-card rounded-3xl p-7 sm:p-12 text-center relative overflow-hidden">
+                    <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-48 w-96 rounded-full bg-sky-500/20 blur-3xl"></div>
+                    <div class="relative z-10">
+                        <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white">
+                            Siap Order Akun Immortal Polosan?
+                        </h2>
+                        <p class="mx-auto mt-3 max-w-xl text-sm sm:text-base text-slate-300">
+                            Cek stok ready hari ini langsung lewat WhatsApp. Respon cepat, harga bersahabat, dan transaksi direct terpercaya.
+                        </p>
+                        <div class="mt-7">
+                            <a href="#" data-wa-link class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 px-8 py-4 text-sm sm:text-base font-bold text-white shadow-xl shadow-sky-500/25 hover:from-sky-400 hover:to-blue-500 hover:-translate-y-0.5 transition-all">
+                                <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825 0 6.938 3.112 6.938 6.937 0 3.824-3.113 6.937-6.938 6.937z"/>
+                                </svg>
+                                Chat Admin di WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== 7. FOOTER MINIMAL ==================== -->
+    <footer class="border-t border-slate-800/70 px-4 py-6 sm:px-6 bg-[#040812]/90">
+        <div class="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+            <p>&copy; 2026 <strong class="text-slate-200">JAPA BOSEN IMO</strong> &bull; All rights reserved.</p>
+            <div class="flex items-center gap-5">
+                <a href="#keunggulan" class="hover:text-white transition-colors">Keunggulan</a>
+                <a href="#transaksi" class="hover:text-white transition-colors">Sistem Direct</a>
+                <a href="#testimoni" class="hover:text-white transition-colors">Testimoni</a>
+                <a href="#" data-wa-link class="font-semibold text-sky-400 hover:text-sky-300 transition-colors">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== LIGHTBOX MODAL (BESAR & JELAS) ==================== -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-3 sm:p-6" role="dialog" aria-modal="true" aria-label="Preview Testimoni">
+        <!-- Tombol Tutup (X) -->
+        <button id="closeLightboxBtn" type="button" aria-label="Tutup preview" class="absolute top-3 right-3 sm:top-5 sm:right-5 rounded-full border border-slate-700 bg-slate-900/90 p-2.5 text-slate-200 hover:bg-slate-800 hover:text-white transition-colors z-10">
+            <svg class="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+        </button>
+
+        <!-- Tombol Sebelumnya (Prev) -->
+        <button id="prevBtn" type="button" aria-label="Gambar sebelumnya" class="absolute left-2 sm:left-5 top-1/2 -translate-y-1/2 rounded-full border border-slate-700 bg-slate-900/90 p-2.5 sm:p-3 text-white hover:bg-sky-500 hover:border-sky-400 transition-colors z-10">
+            <svg class="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+            </svg>
+        </button>
+
+        <!-- Konten Gambar Utama -->
+        <div class="lightbox-pop flex flex-col items-center max-w-2xl w-full">
+            <img id="lightboxImage" src="" alt="Preview Testimoni" class="max-h-[78vh] w-auto max-w-full rounded-2xl border border-slate-700/80 shadow-2xl object-contain bg-slate-950" />
+            <div class="mt-3.5 text-center px-4">
+                <p id="lightboxCaption" class="text-sm font-medium text-white"></p>
+                <p id="lightboxCounter" class="mt-1 text-xs text-slate-400"></p>
+            </div>
+        </div>
+
+        <!-- Tombol Berikutnya (Next) -->
+        <button id="nextBtn" type="button" aria-label="Gambar berikutnya" class="absolute right-2 sm:right-5 top-1/2 -translate-y-1/2 rounded-full border border-slate-700 bg-slate-900/90 p-2.5 sm:p-3 text-white hover:bg-sky-500 hover:border-sky-400 transition-colors z-10">
+            <svg class="h-5 w-5 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+            </svg>
+        </button>
+    </div>
+
+    <!-- ==================== KONFIGURASI & JAVASCRIPT ==================== -->
+    <script>
+        /**
+         * =====================================================================
+         * KONFIGURASI UTAMA TOKO (EDIT BAGIAN INI SAJA)
+         * =====================================================================
+         */
+        // Ganti dengan nomor WhatsApp Anda (format internasional tanpa + atau spasi)
+        const WA_NUMBER = "6281234567890";
+
+        // Pesan otomatis saat pengunjung menekan tombol Order via WhatsApp
+        const WA_MESSAGE = "Halo admin JAPA BOSEN IMO! Saya mau tanya stok akun polosan Immortal MLBB yang ready hari ini.";
+
+        /**
+         * Helper pembuat gambar contoh (SVG Data URI) agar langsung rapi tanpa link rusak.
+         * Saat ingin memakai screenshot asli, cukup ganti nilai "image" di TESTIMONI_LIST
+         * dengan path file lokal Anda, contoh: "testi/1.jpg" atau URL gambar.
+         */
+        const makeDummyCard = (nomor, judul, subjudul, metode, warna = "#38bdf8") => {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+                <defs>
+                    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#0b152a"/>
+                        <stop offset="100%" stop-color="#050b16"/>
+                    </linearGradient>
+                </defs>
+                <rect width="600" height="800" fill="url(#bg)"/>
+                <rect x="28" y="28" width="544" height="744" rx="28" fill="#0f172a" fill-opacity="0.7" stroke="${warna}" stroke-opacity="0.35" stroke-width="2"/>
+                <rect x="175" y="90" width="250" height="44" rx="22" fill="${warna}" fill-opacity="0.14" stroke="${warna}" stroke-opacity="0.4"/>
+                <text x="300" y="119" text-anchor="middle" fill="${warna}" font-family="Arial, sans-serif" font-size="18" font-weight="bold">BUKTI TRANSAKSI #${nomor}</text>
+                <circle cx="300" cy="255" r="56" fill="${warna}" fill-opacity="0.12" stroke="${warna}" stroke-width="3"/>
+                <path d="M276 255 L293 272 L326 238" fill="none" stroke="${warna}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="300" y="385" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="36" font-weight="bold">${judul}</text>
+                <text x="300" y="438" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="24">${subjudul}</text>
+                <rect x="90" y="510" width="420" height="1" fill="#334155"/>
+                <text x="300" y="565" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Metode: ${metode}</text>
+                <text x="300" y="610" text-anchor="middle" fill="#34d399" font-family="Arial, sans-serif" font-size="20" font-weight="bold">Status: DONE &amp; AMAN</text>
+                <text x="300" y="715" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="20" font-weight="bold" letter-spacing="2">JAPA BOSEN IMO</text>
+            </svg>`;
+            return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+        };
+
+        /**
+         * DAFTAR TESTIMONI
+         * Tambah atau ubah item di bawah ini kapan saja (tidak ada tombol upload untuk pengunjung).
+         * Contoh pakai gambar asli:
+         * { image: "testi/1.jpg", caption: "Done Polosan Immortal ★105 • Direct QRIS" },
+         */
+        const TESTIMONI_LIST = [
+            { image: makeDummyCard("01", "Immortal ★105", "Polosan • All Unbind", "QRIS Direct", "#38bdf8"), caption: "Done Polosan Immortal ★105 • All Unbind" },
+            { image: makeDummyCard("02", "Immortal ★112", "Akun Bersih • Siap Push", "Transfer BCA", "#60a5fa"), caption: "Done Direct via BCA • Proses Cepat" },
+            { image: makeDummyCard("03", "Immortal ★100", "Monsep Aman • No Bind", "DANA Direct", "#34d399"), caption: "Sold Out Polosan Immortal ★100" },
+            { image: makeDummyCard("04", "Immortal ★128", "Repeat Order Buyer", "QRIS Direct", "#38bdf8"), caption: "Repeat Order • Aman & Terpercaya" },
+            { image: makeDummyCard("05", "Immortal ★101", "Polosan Fresh Tier", "Transfer BRI", "#60a5fa"), caption: "Done Akun Polosan Bersih ★101" },
+            { image: makeDummyCard("06", "Immortal ★140", "High Star • All Unbind", "SeaBank Direct", "#34d399"), caption: "Done Immortal ★140 • Lancar Jaya" }
+        ];
+
+        // ==================== INISIALISASI LINK WHATSAPP ====================
+        const WA_URL = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(WA_MESSAGE)}`;
+        document.querySelectorAll('[data-wa-link]').forEach((link) => {
+            link.setAttribute('href', WA_URL);
+            link.setAttribute('target', '_blank');
+            link.setAttribute('rel', 'noopener noreferrer');
+        });
+
+        // ==================== RENDER GALERI & LOGIKA LIGHTBOX ====================
+        const testimonialGrid = document.getElementById('testimonialGrid');
+        const lightboxModal = document.getElementById('lightboxModal');
+        const lightboxImage = document.getElementById('lightboxImage');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+        const lightboxCounter = document.getElementById('lightboxCounter');
+        const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        let activeIndex = 0;
+
+        function updateLightbox(index) {
+            if (!TESTIMONI_LIST.length) return;
+            activeIndex = (index + TESTIMONI_LIST.length) % TESTIMONI_LIST.length;
+            const current = TESTIMONI_LIST[activeIndex];
+            lightboxImage.src = current.image;
+            lightboxImage.alt = current.caption || 'Testimoni JAPA BOSEN IMO';
+            lightboxCaption.textContent = current.caption || 'Testimoni JAPA BOSEN IMO';
+            lightboxCounter.textContent = `${activeIndex + 1} / ${TESTIMONI_LIST.length}`;
+        }
+
+        function openLightbox(index) {
+            updateLightbox(index);
+            lightboxModal.classList.remove('hidden');
+            lightboxModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightboxModal.classList.add('hidden');
+            lightboxModal.classList.remove('flex');
+            lightboxImage.src = '';
+            document.body.style.overflow = '';
+        }
+
+        // Event tombol & klik luar area gambar
+        closeLightboxBtn.addEventListener('click', closeLightbox);
+        prevBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            updateLightbox(activeIndex - 1);
+        });
+        nextBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            updateLightbox(activeIndex + 1);
+        });
+        lightboxModal.addEventListener('click', (e) => {
+            if (e.target === lightboxModal) closeLightbox();
+        });
+
+        // Navigasi Keyboard (ArrowLeft, ArrowRight, Escape)
+        document.addEventListener('keydown', (e) => {
+            if (lightboxModal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') updateLightbox(activeIndex - 1);
+            if (e.key === 'ArrowRight') updateLightbox(activeIndex + 1);
+        });
+
+        // Render thumbnail rapat dengan overlay ikon kaca pembesar saat hover
+        TESTIMONI_LIST.forEach((item, index) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.setAttribute('aria-label', `Perbesar ${item.caption || 'Testimoni ' + (index + 1)}`);
+            btn.className = 'group relative aspect-[3/4] w-full overflow-hidden rounded-xl border border-slate-800/90 bg-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-500 hover:border-sky-400/70 transition-all';
+            btn.innerHTML = `
+                <img
+                    src="${item.image}"
+                    alt="${item.caption || 'Testimoni JAPA BOSEN IMO'}"
+                    loading="lazy"
+                    class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/45 transition-colors flex items-center justify-center">
+                    <span class="opacity-0 group-hover:opacity-100 scale-90 group-hover:scale-100 transition-all flex h-9 w-9 items-center justify-center rounded-full bg-sky-500/90 text-white shadow-lg">
+                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z"/>
+                        </svg>
+                    </span>
+                </div>
+            `;
+            btn.addEventListener('click', () => openLightbox(index));
+            testimonialGrid.appendChild(btn);
+        });
+    </script>
+</body>
+</html>
